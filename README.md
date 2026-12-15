@@ -66,50 +66,102 @@
 
 Vaneform provides a free website traffic checker that allows users to look up any site's monthly visits, traffic sources and top countries. The service offers up to three free lookups per day and additional lookups with a free account. It also lists growth‑focused websites and provides related tools and API access for developers.
 
-**Areas:** Analytics · Traffic · SEO · FreeTool · Web
+**Areas:** Analytics · Traffic · SEO · Web · Free
 
 ## Vaneform on APIs.io
 
 Everything profiled for Vaneform is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vaneform-com/](https://apis.io/providers/vaneform-com/)** — or go straight to one of the APIs or properties below.
 
+### APIs (5)
+
+- [Vaneform Account API](https://apis.io/apis/vaneform-com/vaneform-com-account-api/) — Plan, website-lookup count, and credits. This call spends 0.
+- [Vaneform Bulk Traffic API](https://apis.io/apis/vaneform-com/vaneform-com-bulk-traffic-api/) — High-volume batch traffic lookup billed against dedicated bulk traffic credits.
+- [Vaneform Compare API](https://apis.io/apis/vaneform-com/vaneform-com-compare-api/) — Bulk and TLD compare. Scale plus registry.
+- [Vaneform Domain API](https://apis.io/apis/vaneform-com/vaneform-com-domain-api/) — Cached snapshot for one domain.
+- [Vaneform Keyword API](https://apis.io/apis/vaneform-com/vaneform-com-keyword-api/) — US/EN keyword brief. Pro-only.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Vaneform Agentic Access](https://apis.io/agentic-access/vaneform-com/vaneform-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AccountResource](https://apis.io/schemas/vaneform-com/vaneform-com-account-resource/)
+- [BulkRegistryResponse](https://apis.io/schemas/vaneform-com/vaneform-com-bulk-registry-response/)
+- [BulkTrafficResponse](https://apis.io/schemas/vaneform-com/vaneform-com-bulk-traffic-response/)
+- [CompareResource](https://apis.io/schemas/vaneform-com/vaneform-com-compare-resource/)
+- [DomainResource](https://apis.io/schemas/vaneform-com/vaneform-com-domain-resource/)
+- [KeywordResource](https://apis.io/schemas/vaneform-com/vaneform-com-keyword-resource/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vaneform Com Context](https://apis.io/jsonld/vaneform-com/vaneform-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Vaneform API Rules](https://apis.io/rules/vaneform-com/vaneform-com-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Vaneform Authentication](https://apis.io/security/vaneform-com/vaneform-com-authentication/)
 - [Vaneform Domain Security](https://apis.io/security/vaneform-com/vaneform-com-domain-security/)
+- [Vaneform Vulnerability Disclosure](https://apis.io/security/vaneform-com/vaneform-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Vaneform Plans Pricing](https://apis.io/plans/vaneform-com/vaneform-com-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://vaneform.com/)
+- [Documentation](https://vaneform.com/docs/api)
+- [Getting started](https://vaneform.com/docs/api#quick-start)
+- [API reference](https://vaneform.com/docs/api)
+- [Pricing](https://vaneform.com/pricing)
+- [Changelog](https://vaneform.com/changelog)
+- [Terms of service](https://vaneform.com/terms)
+- [Privacy policy](https://vaneform.com/privacy)
 - [GitHub](https://github.com/vaneform)
 
 ## API Evangelist rating
 
-**Kin Score 4.6** — minimal · rubric 0.30.0 · scored 2026-11-27
+**Kin Score 3.7** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 62.5 |
+| Discoverability | 53.6 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 4.8 |
 | Developer ergonomics | 0.0 |
 | Access clarity | 0.0 |
 
-**Agent readiness 7.6** — agent-aware
+**Agent readiness 4.5** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
