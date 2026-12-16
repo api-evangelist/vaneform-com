@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Vaneform provides a free website traffic checker that allows users to look up any site's monthly visits, traffic sources and top countries. The service offers up to three free lookups per day and additional lookups with a free account. It also lists growth‑focused websites and provides related tools and API access for developers.
+Vaneform is an independent website traffic checker and domain intelligence platform that lets users look up monthly visit estimates, traffic sources, top countries, and search visibility for any website. The service offers up to three free lookups per day, with additional lookups available through a free account. It also provides growth‑focused website listings, related tools, and API access for developers to integrate traffic data into their applications.
 
 **Areas:** Analytics · Traffic · SEO · Web · Free
 
@@ -74,11 +74,11 @@ Everything profiled for Vaneform is published on APIs.io rather than in this rep
 
 ### APIs (5)
 
-- [Vaneform Account API](https://apis.io/apis/vaneform-com/vaneform-com-account-api/) — Plan, website-lookup count, and credits. This call spends 0.
-- [Vaneform Bulk Traffic API](https://apis.io/apis/vaneform-com/vaneform-com-bulk-traffic-api/) — High-volume batch traffic lookup billed against dedicated bulk traffic credits.
 - [Vaneform Compare API](https://apis.io/apis/vaneform-com/vaneform-com-compare-api/) — Bulk and TLD compare. Scale plus registry.
 - [Vaneform Domain API](https://apis.io/apis/vaneform-com/vaneform-com-domain-api/) — Cached snapshot for one domain.
 - [Vaneform Keyword API](https://apis.io/apis/vaneform-com/vaneform-com-keyword-api/) — US/EN keyword brief. Pro-only.
+- [Vaneform Account API](https://apis.io/apis/vaneform-com/vaneform-com-account-api/) — Plan, website-lookup count, and credits. This call spends 0.
+- [Vaneform Bulk Traffic API](https://apis.io/apis/vaneform-com/vaneform-com-bulk-traffic-api/) — High-volume batch traffic lookup billed against dedicated bulk traffic credits.
 
 ### Published properties
 
@@ -143,7 +143,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 3.7** — minimal · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 3.7** — minimal · rubric 0.35.0 · scored 2026-12-12
 
 | Facet | Score |
 |---|---|
@@ -184,6 +184,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | yes |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
 
 **Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
